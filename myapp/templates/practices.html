@@ -1,0 +1,101 @@
+{% extends 'base.html' %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    {% block title %}<title>Title</title> {% endblock %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+{% block content %}
+<section class="practice-areas">
+    <div class="container">
+        <h2 class="section-title">Our Practice Areas</h2>
+
+        <div class="practice-grid">
+
+            <div class="practice-card">
+                <img src="{% static 'images/family2.jpg' %}" alt="Corporate Law">
+                <h3>Corporate & Commercial Law</h3>
+                <p>
+                    We advise businesses on formation, governance,
+                    compliance, and commercial transactions while
+                    minimizing legal risk. <br> <a href="{% url 'contact' %}" class="contact-link">Contact us</a>
+    to discuss how we can support your legal needs.
+</p>
+
+      </div>
+
+            <div class="practice-card">
+                <img src="{% static 'images/family1.jpg' %}" alt="Litigation">
+                <h3>Litigation & Dispute Resolution</h3>
+                <p>
+                    Strong courtroom representation and strategic
+                    negotiation focused on achieving favourable outcomes.
+                    <br> <a href="{% url 'contact' %}" class="contact-link">Contact us</a>
+    to discuss how we can support your legal needs.
+</p>
+
+
+
+            </div>
+
+            <div class="practice-card">
+                <img src="{% static 'images/real_estate.jpg' %}" alt="Property Law">
+                <h3>Property & Real Estate Law</h3>
+                <p>
+                    Secure conveyancing, title verification, leases,
+                    and property dispute resolution.
+                <br> <a href="{% url 'contact' %}" class="contact-link">Contact us</a>
+    to discuss how we can support your legal needs.
+</p>
+
+
+            </div>
+
+            <div class="practice-card">
+                <img src="{% static 'images/employment.jpg' %}" alt="Employment Law">
+                <h3>Employment & Labour Law</h3>
+                <p>
+                    Guidance on contracts, workplace disputes,
+                    disciplinary procedures, and labour compliance.
+                <br> <a href="{% url 'contact' %}" class="contact-link">Contact us</a>
+    to discuss how we can support your legal needs.
+</p>
+
+            </div>
+
+            <div class="practice-card">
+                <img src="{% static 'images/divorce.jpg' %}" alt="Family Law">
+                <h3>Family Law</h3>
+                <p>
+                    Professional and compassionate support in divorce,
+                    custody, succession, and estate matters.
+                <br> <a href="{% url 'contact' %}" class="contact-link">Contact us</a>
+    to discuss how we can support your legal needs.
+</p>
+
+     </div>
+
+            <div class="practice-card">
+                <img src="{% static 'images/contract.jpg' %}" alt="Legal Advisory">
+                <h3>Contract Drafting & Legal Advisory</h3>
+                <p>
+                    Clear, enforceable agreements designed to protect
+                    your personal and business interests.
+                <br> <a href="{% url 'contact' %}" class="contact-link">Contact us</a>
+    to discuss how we can support your legal needs.
+</p>
+
+
+            </div>
+
+        </div>
+    </div>
+
+</section>
+{% endblock %}
+</body>
+</html>

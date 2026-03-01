@@ -1,0 +1,52 @@
+<!{% extends 'base.html' %}
+{% load static %}
+DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    {% block title %}<title>Title</title> {% endblock %}
+	<link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+{% block content %}
+<section class="lawyers-section">
+    <div class="container">
+
+        <h2 class="section-title">Our Lawyers</h2>
+
+        <p class="lawyers-intro">
+            Our strength lies in dedicated legal expertise and a commitment to
+            delivering strategic, results-driven representation. Every matter
+            is approached with professionalism, integrity, and a client-focused mindset.
+        </p>
+
+        <div class="lawyer-card">
+
+            <div class="lawyer-image">
+                <img src="{% static 'images/tiff.png' %}" alt="Charles K. Langat">
+            </div>
+
+            <div class="lawyer-info">
+                <h3>Charles K. Langat</h3>
+                <div class="name-underline"></div>
+                <p class="position">Founder & Lead Advocate</p>
+
+                <p>
+                    Charles K. Langat provides strategic legal solutions with
+                    integrity and professionalism. With extensive experience
+                    in corporate, commercial, and litigation matters, he
+                    delivers practical guidance tailored to each client’s needs.
+                </p>
+
+                <a href="{% url 'contact' %}" class="lawyer-btn">
+                    Schedule a Consultation
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+{% endblock %}
+</body>
+</html>

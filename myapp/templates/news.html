@@ -1,0 +1,63 @@
+{% extends 'base.html' %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Legal News & Articles | CK Langat & Advocates{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" type="text/css">
+</head>
+<body>
+{% block content %}
+<section class="news-section">
+    <div class="container">
+
+        <h2 class="section-title">Latest Legal Articles</h2>
+        <p class="news-intro">
+            Stay informed with our legal insights on topics that matter to individuals and businesses in Kenya.
+        </p>
+
+        <div class="news-grid">
+
+            <!-- Article 1 -->
+            <div class="news-card">
+                <img src="{% static 'images/land-title.jpg' %}" alt="Land Title Registration in Kenya">
+                <div class="news-content">
+                    <h3>Understanding Land Title Registration in Kenya</h3>
+                    <p>
+                        Land ownership in Kenya can be complex. Learn what documents are required, the role of the Lands Registry, and how to avoid common pitfalls when registering property.
+                    </p>
+                    <a href="" class="read-more">Read More</a>
+                </div>
+            </div>
+
+            <!-- Article 2 -->
+            <div class="news-card">
+                <img src="{% static 'images/employment-disputes.jpg' %}" alt="Employment Disputes in Kenya">
+                <div class="news-content">
+                    <h3>How to Handle Employment Disputes in Kenya</h3>
+                    <p>
+                        Whether you’re an employer or employee, understanding labour rights and dispute resolution procedures can save time, stress, and money. Discover key legal steps to handle workplace conflicts.
+                    </p>
+                    <a href="" class="read-more">Read More</a>
+                </div>
+            </div>
+
+            <!-- Article 3 -->
+            <div class="news-card">
+                <img src="{% static 'images/divorce-custody.jpg' %}" alt="Divorce and Child Custody Laws in Kenya">
+                <div class="news-content">
+                    <h3>Divorce & Child Custody Laws in Kenya: What You Need to Know</h3>
+                    <p>
+                        Facing separation is challenging. Learn the legal process for divorce, how custody decisions are made, and what rights both parents have under Kenyan law.
+                    </p>
+                    <a href="" class="read-more">Read More</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+{% endblock %}
+</body>
+</html>

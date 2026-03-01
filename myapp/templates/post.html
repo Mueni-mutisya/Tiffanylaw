@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ article.title }} | CK Langat & Advocates</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+{% block content %}
+
+<section class="news-single-section">
+    <div class="container">
+
+        <!-- Breadcrumb -->
+        <nav class="breadcrumb">
+            <a href="{% url 'index' %}">Home</a> &raquo;
+            <a href="{% url 'singlepost' %}">News</a> &raquo;
+            <span>{{ article.title }}</span>
+        </nav>
+
+        <!-- Full Article -->
+        <article class="news-single-card">
+            <h1>{{ article.title }}</h1>
+            <p class="news-meta">Published on {{ article.published_date|date:"F j, Y" }} | by {{ article.author }}</p>
+
+            <div class="news-image">
+                <img src="{{ article.image.url }}" alt="{{ article.title }}">
+            </div>
+
+            <div class="news-full-content">
+                {% for paragraph in article.content_paragraphs %}
+                    <p>{{ paragraph }}</p>
+                {% endfor %}
+            </div>
+
+            <a href="{% url 'singlepost' %}" class="back-to-news">← Back to News</a>
+        </article>
+
+    </div>
+</section>
+
+{% endblock %}
+</body>
+</html>

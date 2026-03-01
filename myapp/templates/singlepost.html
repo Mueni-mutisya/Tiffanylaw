@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}News | CK Langat & Advocates{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+{% block content %}
+
+<section class="news-section">
+    <div class="container">
+        <h2 class="section-title">Latest Legal News</h2>
+
+        <div class="news-grid">
+
+            <!-- Article 1 -->
+            <div class="news-card">
+                <img src="{% static 'images/employment.jpg' %}" alt="Corporate Compliance">
+                <h3>Corporate Compliance Updates 2026: Nairobi Businesses</h3>
+                <p>Nairobi businesses need to stay compliant with new corporate governance regulations to avoid penalties this year.</p>
+                <a href="" class="read-more">Read More →</a>
+            </div>
+
+            <!-- Article 2 -->
+            <div class="news-card">
+                <img src="{% static 'images/real_estate.jpg' %}" alt="Property Disputes">
+                <h3>Land and Property Dispute Resolutions in Nairobi</h3>
+                <p>Property disputes are increasing in Nairobi due to urban growth. Learn legal methods for resolution and protection of property rights.</p>
+                <a href="" class="read-more">Read More →</a>
+            </div>
+
+            <!-- Article 3 -->
+            <div class="news-card">
+                <img src="{% static 'images/contract.jpg' %}" alt="Employment Law Changes">
+                <h3>Employment Law Changes: Employee Rights in Kenya</h3>
+                <p>Recent employment law reforms in Kenya emphasize employee protection and employer compliance. Know your rights.</p>
+                <a href="" class="read-more">Read More →</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+{% endblock %}
+</body>
+</html>

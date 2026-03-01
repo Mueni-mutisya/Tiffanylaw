@@ -1,0 +1,126 @@
+{% extends "base.html" %}
+{% load static %}
+<!DOCTYPE HTML>
+<html>
+<head>
+	<meta charset="UTF-8">
+<title>{% block title %} Ck Langat and Advocates {%endblock %}</title>
+	<link rel="stylesheet" href="{% static 'css/style.css' %}" type="text/css">
+</head>
+<body>
+{% block content %}
+		<div id="contents">
+		<div id="adbox">
+			<div class="clearfix">
+				{% block hero_image %}<img src="{% static 'images/ckcover2.jpg' %}" alt="Img" height="382" width="500"> {% endblock %}
+				<div class="detail">
+					<h1><b>CK LANGAT &Advocates</b></h1>
+					<h4>The Leading Law Firm in Kenya.</h4>
+					<p>
+						<i>We provide reliable legal representation.</i>
+					</p>
+				</div>
+			</div>
+		</div>
+			<section class="lawyers-section">
+    <div class="container">
+        <h2 class="section-title">Our Lawyers</h2>
+        <p class="lawyers-intro">
+            At CK Langat & Advocates, we pride ourselves on integrity, professionalism, and a client-focused approach. Meet our founder and lead advocate who guides every case with expertise and strategic insight.
+        </p>
+
+        <div class="lawyer-card">
+            <div class="lawyer-image">
+                <img src="{% static 'images/tiff.png' %}" alt="Charles K. Langat">
+            </div>
+            <div class="lawyer-info">
+                <h3>Charles K. Langat</h3>
+                <div class="name-underline"></div>
+                <div class="position">Founder & Lead Advocate</div>
+                <p>
+                    Charles K. Langat has over 10 years of experience providing strategic legal solutions in corporate, commercial, and family law. He is committed to protecting clients’ interests with integrity and professionalism.
+                </p>
+                <a href="{% url 'contact' %}" class="lawyer-btn">Contact Charles</a>
+            </div>
+        </div>
+    </div>
+</section>
+		<div class="highlight">
+			<div class="clearfix">
+				<div class="testimonial">
+					<h2>Testimonials</h2>
+					<p>
+					“Professional, reliable, and truly dedicated to achieving the best outcome. I felt confident and well represented throughout.”
+					</p>
+					<span>-Mueni, Ace African Styles-</span>
+				</div>
+				<h1>The CK Langat & Advocates Promise</h1>
+				<p>
+					Excellence in legal service, transparency in every interaction, and a steadfast commitment to achieving the best possible outcome for those we represent. We approach every matter with diligence, strategic insight, and respect for our clients’ unique circumstances, ensuring that each decision is guided by integrity, professionalism, and a results-focused mindset.
+			</p>
+			</div>
+		</div>
+		<div class="featured">
+			<h2>Why Choose Us?</h2>
+			<ul class="clearfix">
+				<li>
+					<div class="frame1">
+						<div class="box">
+							<img src="{% static 'images/tiff.png' %}" alt="Img" height="130" width="197">
+						</div>
+					</div>
+
+						<p><b>Our lawyers</b></p>
+						<h3>Charles K. Langat
+Founder & Lead Advocate</h3>
+
+<p>Committed to delivering strategic legal solutions with integrity, professionalism, and a client-focused approach.</p>
+					<a href="{% url 'index' %}" class="more">Read More</a>
+				</li>
+				<li>
+					<div class="frame1">
+						<div class="box">
+							<img src="{% static 'images/logo3.jpeg' %}" alt="Img" height="130" width="197">
+						</div>
+					</div>
+					<p>About Us</p>
+					<h3>CK Langat & Advocates</h3>
+					<p>
+						We are committed to providing expert legal counsel with integrity, professionalism, and results-driven solutions. We protect your rights and guide you through every legal challenge.			</p>
+					<a href="{% url 'index' %}" class="more">Read More</a>
+				</li>
+				<li>
+					<div class="frame1">
+						<div class="box">
+							<img src="{% static 'images/ckcover2.jpg' %}" alt="Img" height="130" width="197">
+						</div>
+					</div>
+					<p>What we Offer</p>
+					<h3>Our Services</h3>
+					<p>We provide comprehensive legal services tailored to meet the unique needs of our clients. From strategic advice and litigation to contract review and dispute resolution.</p>
+<!--					<p>-->
+<!--						<b>what we offer</b> Join the discussion on our forum and meet other people in the community.-->
+<!--					</p>-->
+					<a href="{% url 'index' %}" class="more">Read More</a>
+				</li>
+				<li>
+					<div class="frame1">
+						<div class="box">
+							<img src="{% static 'images/logo3.jpeg' %}" alt="Img" height="130" width="197">
+						</div>
+					</div>
+					<p>Contact Us Today</p>
+					<h3>Contact details</h3>
+					<p>Have a legal question or need expert advice? Our team at CK Langat & Advocates is ready to assist you. Click here to
+						<a href="{% url 'contact' %}">Contact us</a> today.</p>
+<!--					<p>-->
+<!--						<b>get in touch with us</b> And we love the challenge of doing something diferent and something special.-->
+<!--					</p>-->
+					<a href="{% url 'index' %}" class="more">Read More</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+	{% endblock %}
+</body>
+</html>

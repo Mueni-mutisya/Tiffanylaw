@@ -1,0 +1,65 @@
+{% extends 'base.html' %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    {% block title %}<title>Title</title> {% endblock %}
+	<link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+{% block content %}
+<div id="contents">
+		<div class="clearfix">
+			<div class="sidebar">
+				<div>
+					<h2>Contact Info</h2>
+					<ul class="contact">
+						<li>
+							<p>
+								<span class="home"></span> <em>CK LANGAT & <br> ADVOCATES</em> NAROK, KENYA
+							</p>
+						</li>
+						<li>
+							<p class="phone">
+								Phone: (+254) 729 930 162
+							</p>
+						</li>
+<!--						<li>-->
+<!--							<p class="fax">-->
+<!--								Fax: (+20) -->
+<!--							</p>-->
+<!--						</li>-->
+						<li>
+							<p class="mail">
+								Email: ckladvocates@yahoo.com
+							</p>
+						</li>
+					</ul>
+				</div>
+			</div>
+			<div class="main">
+				<h1>Contact</h1>
+				<h2>Send Us a Quick Message</h2>
+				<p>
+					Having any legal issue that needs representation? Send us a message!
+				<form action="{% url 'contact' %}" method="post" class="message">
+				{% csrf_token %}
+					<label>First Name</label>
+					<input type="text" value="" name="first_name">
+					<label>Last Name</label>
+					<input type="text" value="" name="last_name">
+				    <label>Phone_Number</label>
+				    <input type="tel" name="phone_number">
+					<label>Email Address</label>
+				    <input type="email" name="email_address" required>
+					<label>Message</label>
+				    <textarea name="message" class="message-box" placeholder="Type your message here..."></textarea>
+				<input type="submit" name="submit" id="submit" value="Submit">
+				</form>
+			</div>
+		</div>
+	</div>
+{% endblock %}
+</body>
+</html>

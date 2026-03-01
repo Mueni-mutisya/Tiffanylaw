@@ -1,0 +1,83 @@
+{% load static %}
+<!DOCTYPE HTML>
+<html>
+<head>
+	<meta charset="UTF-8">
+
+	<link rel="stylesheet" href="{% static 'css/style.css' %}" type="text/css">
+</head>
+<body>
+<div id="header">
+		<div class="clearfix">
+			<div class="logo">
+				<a href={% url 'index' %}><img src="{% static 'images/logo3.jpeg' %}" alt="LOGO" width="200" height="90"></a>
+			</div>
+			<ul class="navigation">
+				<li class="active">
+					<a href="{% url 'index' %}" color="gray">Home</a>
+				</li>
+				<li>
+					<a href="{% url 'about' %}">About</a>
+				</li>
+				<li>
+					<a href="{% url 'practices' %}">Practices</a>
+				</li>
+				<li>
+					<a href="{% url 'lawyers' %}">Our Lawyers</a>
+				</li>
+				<li>
+					<a href="{% url 'news' %}">News</a>
+					<div>
+						<a href="{% url 'singlepost' %}">News Single Post</a>
+					</div>
+				</li>
+				<li>
+					<a href="{% url 'contact' %}">Contact</a>
+				</li>
+			</ul>
+			</div>
+	</div>
+	{% block content %}
+	{% endblock %}
+<div id="footer">
+		<div class="clearfix">
+			<div class="section">
+				<h4>Latest News</h4>
+				<p>
+					Recent Employment & Labour Relations Court decisions have reaffirmed employee rights, with courts upholding compensation for unfair dismissals where due process was not followed, emphasising compliance with Kenya’s Employment Act.
+<!--					This website template has been designed by Free Website Templates for you, for free. You can replace all this text with your own text. You can remove any link.-->
+				</p>
+			</div>
+			<div class="section contact">
+				<h4>Contact Us</h4>
+				<p>
+					<span>Address:</span> Narok, Kenya
+				</p>
+				<p>
+					<span>Phone:</span> <a href="tel:+254729930162">+254729930162</a>
+</p>
+				<p>
+					<span>Email:</span> ckl-advoactes@yahoo.com
+				</p>
+			</div>
+			<div class="section">
+				<h4>SEND US A MESSAGE</h4>
+				<p>
+					If you're having any legal issue,  don't hesitate to ask for help.
+				</p>
+				<a href="" class="subscribe">Click to send us an email</a>
+			</div>
+		</div>
+		<div id="footnote">
+			<div class="clearfix">
+				<div class="connect">
+					<a href="" class="facebook"></a><a href="" class="twitter"></a><a href="" class="googleplus"></a><a href="" class="pinterest"></a>
+				</div>
+				<p>
+					© Copyright 2026 CK Langat and Advocates. All Rights Reserved.
+				</p>
+			</div>
+		</div>
+	</div>
+</body>
+</html>
