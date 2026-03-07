@@ -1,0 +1,72 @@
+#header {
+	background: #4d4f4b url(../images/bg-header.jpg) repeat-x left bottom;
+	padding: 40px 0 46px;
+}
+
+.highlight {
+    background-color: #eeeeee;   /* soft light grey */
+    padding: 70px 20px;
+}
+
+/* CENTER the whole content */
+.highlight .clearfix {
+    max-width: 1100px;   /* prevents content touching edges */
+    margin: 0 auto;      /* centers section */
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* ===== Testimonial Box ===== */
+.testimonial {
+    background-color: #ffffff;
+    color: #000000;
+    padding: 35px;
+    flex: 1 1 450px;   /* balanced width */
+    border-radius: 6px;
+    border-left: 5px solid #000;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+.testimonial h2 {
+    margin-bottom: 15px;
+    font-size: 24px;
+    color: #000;
+}
+
+.testimonial p {
+    font-style: italic;
+    line-height: 1.7;
+    color: #333;
+}
+
+.testimonial span {
+    display: block;
+    margin-top: 18px;
+    font-weight: bold;
+    color: #555;
+}
+
+/* ===== Promise Section ===== */
+#promise {
+    background-color: #f7f7f7;  /* light grey instead of black */
+    color: #000000;
+    padding: 35px;
+    flex: 1 1 450px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+#promise h1 {
+    font-size: 26px;
+    margin-bottom: 15px;
+    color: #000;
+}
+
+#promise p {
+    line-height: 1.8;
+    color: #333;
+}

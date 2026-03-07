@@ -4,7 +4,8 @@
 <head>
 	<meta charset="UTF-8">
 
-	<link rel="stylesheet" href="{% static 'css/style.css' %}" type="text/css">
+	<link rel="stylesheet" href="{% static 'css/style1.css' %}" type="text/css">
+	<link rel="stylesheet" href="{% static 'css/my.css' %}">
 </head>
 <body>
 <div id="header">
@@ -13,8 +14,8 @@
 				<a href={% url 'index' %}><img src="{% static 'images/logo3.jpeg' %}" alt="LOGO" width="200" height="90"></a>
 			</div>
 			<ul class="navigation">
-				<li class="active">
-					<a href="{% url 'index' %}" color="gray">Home</a>
+				<li>
+					<a href="{% url 'index' %}">Home</a>
 				</li>
 				<li>
 					<a href="{% url 'about' %}">About</a>

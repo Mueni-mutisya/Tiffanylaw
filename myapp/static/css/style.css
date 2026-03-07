@@ -1,4 +1,5 @@
-/* Website template by freewebsitetemplates.com */
+
+
 body {
 	background-color: #e2e2e2;
 	min-width: 960px;
@@ -123,10 +124,7 @@ img {
 	text-align: center;
 }
 /*------------ HEADER ------------*/
-#header {
-	background: #4e5944 url(../images/bg-header.jpg) repeat-x left bottom;
-	padding: 40px 0 46px;
-}
+
 /** logo **/
 .logo {
 	float: left;
@@ -281,6 +279,7 @@ p a:hover {
 	width: 260px;
 	margin-left: 20px;
 	padding: 24px 20px;
+	background color: #fff;
 }
 .testimonial > span {
 	color: #626262;
@@ -288,6 +287,7 @@ p a:hover {
 	font: 14px/24px Arial, Helvetica, sans-serif;
 	text-align: right;
 }
+
 .featured {
 	padding: 30px 0;
 }
@@ -610,940 +610,887 @@ p a:hover {
 #footnote .connect a.pinterest {
 	background-position: 0 -196px;
 }
-.logo {
-    height: 5px;   /* FIXED height */
-    width: auto;    /* keeps proportions */
+.lawyers-section {
+    padding: 60px 20px;
+    background-color: #f5f5f5; /* light gray background to highlight lawyers */
+    border-radius: 10px;
+    text-align: center;
 }
+
+.lawyers-section .section-title {
+    font-size: 2.2rem;
+    color: #1a1a1a; /* dark text for contrast */
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.lawyers-section .lawyers-intro {
+    color: #333333;
+    font-size: 1rem;
+    margin-bottom: 40px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* LAWYER CARD */
+.lawyer-card {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 30px;
+    background-color: #ffffff; /* white cards for clean look */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1); /* subtle shadow */
+    margin-bottom: 30px;
+}
+
+/* IMAGE PART */
+.lawyer-card .lawyer-image {
+    flex: 0 0 200px;
+    max-width: 200px;
+}
+
+.lawyer-card .lawyer-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+    border: 2px solid #ddd; /* subtle border for professional look */
+}
+
+/* INFO PART */
+.lawyer-card .lawyer-info {
+    flex: 1;
+    color: #1a1a1a; /* dark text */
+    text-align: left;
+}
+
+.lawyer-card .lawyer-info h3 {
+    font-size: 1.5rem;
+    color: #1a1a1a;
+    margin-bottom: 5px;
+}
+
+.lawyer-card .lawyer-info .position {
+    font-size: 1rem;
+    color: #555555;
+    margin-bottom: 15px;
+}
+
+.lawyer-card .lawyer-info p {
+    font-size: 0.95rem;
+    color: #333333;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+/* BUTTON */
+.lawyer-card .lawyer-btn {
+    display: inline-block;
+    background-color: #1a1a1a; /* dark button to match theme */
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.lawyer-card .lawyer-btn:hover {
+    background-color: #ff9800; /* accent color on hover */
+    color: #000000;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .lawyer-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .lawyer-card .lawyer-image {
+        margin-bottom: 20px;
+    }
+
+    .lawyer-card .lawyer-info {
+        text-align: center;
+    }
+}
+/* ABOUT PAGE CONTAINER */
 .about-section {
-    padding: 50px 20px;
-    background-color: #f2f2f2; /* optional */
+    background-color: #f5f5f5; /* light gray for contrast */
+    padding: 60px 20px;
+    border-radius: 10px;
+    margin-bottom: 50px;
 }
 
 .about-container {
     display: flex;
-    align-items: center;          /* vertical alignment */
-    gap: 40px;                    /* space between image and text */
-    max-width: 1000px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 40px;
+    max-width: 1200px;
     margin: 0 auto;
-    flex-wrap: wrap;              /* ensures responsiveness */
 }
 
-/* Image styling */
+/* IMAGE ON LEFT */
+.about-image {
+    flex: 0 0 300px;
+    max-width: 300px;
+}
+
 .about-image img {
     width: 100%;
-    max-width: 500px;             /* control image size */
-    height: auto;
-    border-radius: 8px;           /* optional rounded corners */
+    border-radius: 10px;
+    object-fit: cover;
+    border: 2px solid #ddd; /* subtle professional border */
 }
 
-/* Text styling */
+/* TEXT ON RIGHT */
 .about-text {
-    flex: 1;                       /* text takes remaining space */
+    flex: 1;
+    color: #1a1a1a;
+    font-size: 1rem;
+    line-height: 1.6;
+    text-align: left;
 }
 
 .about-text h2 {
     font-size: 2rem;
-    margin-bottom: 20px;
-    color: #333333;                /* dark blue or match logo */
+    color: #1a1a1a;
+    margin-bottom: 15px;
 }
 
-.about-text p {
-    font-size: 1.1rem;
-    line-height: 1.6;
-    color: #333;
+.about-text h3 {
+    font-size: 1.2rem;
+    color: #333333;
+    margin-bottom: 5px;
 }
-.achievements-section {
-    padding: 50px 20px;
+
+/* SUBSEQUENT TEXT BLOCKS */
+.tiff {
     max-width: 1000px;
-    margin: 0 auto;
-    background-color: #f9f9f9; /* optional light background */
+    margin: 0 auto 50px auto;
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #2b2b2b; /* dark gray to match main theme */
+    border-radius: 10px;
+    color: #f5f5f5;
 }
-.testimonials {
-    max-width: 1200px;       /* keeps content from stretching too wide */
-    margin: 0 auto;          /* centers the div horizontally */
-    padding: 10px 20px;      /* space inside: top/bottom 40px, left/right 30px */
-    box-sizing: border-box;  /* ensures padding doesn’t exceed width */
-    /* optional light grey background */
-    border-radius: 2px;      /* optional rounded corners for a softer look */
+
+.tiff h2 {
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+.tiff p {
+    color: #cccccc;
+    font-size: 1rem;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* ACHIEVEMENTS SECTION */
+.achievements-section {
+    background-color: #f5f5f5;
+    max-width: 1000px;
+    margin: 0 auto 50px auto;
+    padding: 40px 20px;
+    border-radius: 10px;
+    text-align: center;
 }
 
 .achievements-section h2 {
-    font-size: 2rem;
+    color: #1a1a1a;
     margin-bottom: 25px;
-    color: #0d1b2a; /* matches law firm branding */
-    text-align: center;
+    font-size: 1.8rem;
 }
 
 .achievements-list {
-    list-style-type: disc; /* standard bullets */
-    padding-left: 40px;
-    font-size: 1.1rem;
-    line-height: 1.6;
-    color: #333;
+    list-style-type: none;
+    padding: 0;
 }
 
 .achievements-list li {
-    margin-bottom: 15px; /* space between items */
-}
-.tiff {
-    max-width: 1200px;       /* keeps content from stretching too wide */
-    margin: 0 auto;          /* centers the div horizontally */
-    padding: 10px 20px;      /* space inside: top/bottom 40px, left/right 30px */
-    box-sizing: border-box;  /* ensures padding doesn’t exceed width */
-    /* optional light grey background */
-    border-radius: 2px;
-    }
-    {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, Helvetica, sans-serif;
     background-color: #ffffff;
-    color: #333;
-}
-
-/* ===== CONTAINER ===== */
-.container {
-    max-width: 1200px;
-    margin: auto;
-    padding: 60px 20px;
-}
-
-/* ===== SECTION TITLE ===== */
-.section-title {
-    text-align: center;
-    font-size: 2.2rem;
-    margin-bottom: 50px;
-    color: #1f1f1f;
-}
-
-/* ===== PRACTICE AREA SECTION ===== */
-.practice-areas {
-    background-color: #f2f2f2;
-}
-
-/* ===== GRID LAYOUT ===== */
-.practice-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
-    align-items: stretch;
-}
-
-/* ===== CARD STYLE ===== */
-.practice-card {
-    background: #ffffff;
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-
-    display: flex;
-    flex-direction: column;
-    height: 100%;
-
-    transition: 0.3s ease;
-}
-
-.practice-card:hover {
-    transform: translateY(-8px);
-}
-
-/* ===== IMAGE CONTROL (VERY IMPORTANT) ===== */
-.practice-card img {
-    width: 100%;
-    height: 220px;      /* forces all images same size */
-    object-fit: cover;  /* prevents stretching */
-    display: block;
-}
-
-/* ===== TEXT STYLING ===== */
-.practice-card h3 {
-    padding: 20px 20px 10px;
-    color: #2c2c2c;
-    font-size: 1.2rem;
-}
-
-.practice-card p {
-    padding: 0 20px 25px;
-    line-height: 1.6;
-    color: #555;
-    flex-grow: 1;
-}
-
-/* ===== RESPONSIVE DESIGN ===== */
-@media (max-width: 992px) {
-    .practice-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 600px) {
-    .practice-grid {
-        grid-template-columns: 1fr;
-    }
-}
-.lawyers-section {
-    background-color: #f2f2f2;
-    padding: 100px 20px;
-}
-
-.section-title {
-    text-align: center;
-    font-size: 2.4rem;
-    margin-bottom: 30px;
-    color: #2c2c2c;
-}
-
-.lawyers-intro {
-    text-align: center;
-    max-width: 750px;
-    margin: 0 auto 60px auto;
-    color: #555;
-    line-height: 1.7;
-}
-
-/* ===== LAWYER CARD ===== */
-.lawyer-card {
-    display: flex;
-    align-items: center;
-    gap: 50px;
-    background: #ffffff;
-    padding: 60px;
-    border-radius: 12px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-    position: relative;
-    transition: 0.3s ease;
-}
-
-.lawyer-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 15px 30px rgba(0,0,0,0.12);
-}
-
-/* ===== IMAGE ===== */
-.lawyer-image {
-    flex-shrink: 0;
-    position: relative;
-    z-index: 2;
-}
-
-.lawyer-image img {
-    width: 320px;
-    height: 380px;
-    object-fit: cover;
-    border-radius: 8px;
-    transform: translateX(-30px); /* slight overlap */
-    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
-}
-
-/* ===== INFO ===== */
-.lawyer-info {
-    flex: 1;
-}
-
-.lawyer-info h3 {
-    font-size: 2rem;
-    color: #2c2c2c;
-    margin-bottom: 6px;
-}
-
-.name-underline {
-    width: 60px;
-    height: 4px;
-    background-color: #c5a047; /* gold accent line */
+    color: #1a1a1a;
     margin-bottom: 15px;
-}
-
-.position {
-    font-weight: 600;
-    color: #777;
-    margin-bottom: 20px;
-}
-
-.lawyer-info p {
-    line-height: 1.7;
-    color: #444;
-    margin-bottom: 25px;
-}
-
-/* ===== BUTTON ===== */
-.lawyer-btn {
-    display: inline-block;
-    padding: 12px 28px;
-    background-color: #2c2c2c;
-    color: #ffffff;
-    text-decoration: none;
-    border-radius: 4px;
-    font-weight: 600;
-    transition: 0.3s ease;
-}
-
-.lawyer-btn:hover {
-    background-color: #000;
-}
-
-/* ===== RESPONSIVE ===== */
-@media (max-width: 992px) {
-    .lawyer-card {
-        flex-direction: column;
-        text-align: center;
-        padding: 40px 20px;
-    }
-
-    .lawyer-image img {
-        transform: translateX(0);
-        width: 100%;
-        max-width: 350px;
-        height: auto;
-    }
-
-    .lawyer-info h3 {
-        font-size: 1.8rem;
-    }
-}
-/* ===== LAWYERS SECTION ===== */
-.lawyers-section {
-    background-color: #f2f2f2;
-    padding: 100px 20px;
-}
-
-.section-title {
-    text-align: center;
-    font-size: 2.4rem;
-    margin-bottom: 30px;
-    color: #2c2c2c;
-}
-
-.lawyers-intro {
-    text-align: center;
-    max-width: 750px;
-    margin: 0 auto 60px auto;
-    color: #555;
-    line-height: 1.7;
-}
-
-/* ===== LAWYER CARD ===== */
-.lawyer-card {
-    display: flex;
-    align-items: center;
-    gap: 50px;
-    background: #ffffff;
-    padding: 60px;
-    border-radius: 12px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-    transition: 0.3s ease;
-}
-
-.lawyer-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 15px 30px rgba(0,0,0,0.12);
-}
-
-/* ===== IMAGE ===== */
-.lawyer-image {
-    flex-shrink: 0;
-    position: relative;
-    z-index: 2;
-}
-
-.lawyer-image img {
-    width: 320px;
-    height: 380px;
-    object-fit: cover;
+    padding: 15px 20px;
     border-radius: 8px;
-    transform: translateX(-30px); /* slight overlap effect */
-    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
-}
-
-/* ===== INFO ===== */
-.lawyer-info {
-    flex: 1;
-}
-
-.lawyer-info h3 {
-    font-size: 2rem;
-    color: #2c2c2c;
-    margin-bottom: 6px;
-}
-
-.name-underline {
-    width: 60px;
-    height: 4px;
-    background-color: #c5a047; /* gold accent line */
-    margin-bottom: 15px;
-}
-
-.position {
-    font-weight: 600;
-    color: #777;
-    margin-bottom: 20px;
-}
-
-.lawyer-info p {
-    line-height: 1.7;
-    color: #444;
-    margin-bottom: 25px;
-}
-
-/* ===== BUTTON ===== */
-.lawyer-btn {
-    display: inline-block;
-    padding: 12px 28px;
-    background-color: #2c2c2c;
-    color: #ffffff;
-    text-decoration: none;
-    border-radius: 4px;
-    font-weight: 600;
-    transition: 0.3s ease;
-}
-
-.lawyer-btn:hover {
-    background-color: #000;
-}
-
-/* ===== RESPONSIVE ===== */
-@media (max-width: 992px) {
-    .lawyer-card {
-        flex-direction: column;
-        text-align: center;
-        padding: 40px 20px;
-    }
-
-    .lawyer-image img {
-        transform: translateX(0);
-        width: 100%;
-        max-width: 350px;
-        height: auto;
-    }
-
-    .lawyer-info h3 {
-        font-size: 1.8rem;
-    }
-}
-
-.news-section {
-    background-color: #f2f2f2;
-    padding: 80px 20px;
-}
-
-.news-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
-}
-
-.news-card {
-    background: #ffffff;
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
-    padding-bottom: 20px;
-    display: flex;
-    flex-direction: column;
-    transition: 0.3s ease;
-}
-
-.news-card:hover {
-    transform: translateY(-6px);
-}
-
-.news-card img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-}
-
-.news-card h3 {
-    font-size: 1.2rem;
-    color: #2c2c2c;
-    padding: 15px 20px 5px;
-}
-
-.news-card p {
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
     font-size: 1rem;
-    color: #555;
-    padding: 0 20px 15px;
+    text-align: left;
+}
+
+/* TESTIMONIALS */
+.testimonials {
+    max-width: 1000px;
+    margin: 0 auto 50px auto;
+    padding: 40px 20px;
+    background-color: #2b2b2b;
+    border-radius: 10px;
+    color: #f5f5f5;
+    text-align: center;
+}
+
+.testimonials h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.testimonials h4 {
+    font-size: 1.1rem;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #ff9800; /* accent color */
+}
+
+.testimonials p {
+    font-size: 1rem;
+    margin-bottom: 15px;
+    color: #cccccc;
     line-height: 1.6;
 }
 
-.read-more {
-    display: inline-block;
-    margin: 0 20px;
-    color: #2c2c2c;
-    font-weight: 600;
+/* CONTACT INFO IN TESTIMONIALS */
+.testimonials a {
+    color: #ff9800;
     text-decoration: none;
-    margin-top: auto;
+    font-weight: bold;
 }
 
-.read-more:hover {
+.testimonials a:hover {
     text-decoration: underline;
 }
 
-/* ===== NEWS SINGLE POST ===== */
-.news-single-section {
-    background-color: #f9f9f9;
-    padding: 80px 20px;
+/* RESPONSIVE DESIGN */
+@media (max-width: 992px) {
+    .about-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .about-text {
+        text-align: center;
+    }
+
+    .about-image {
+        margin-bottom: 20px;
+    }
 }
 
+@media (max-width: 768px) {
+    .tiff, .achievements-section, .testimonials {
+        padding: 30px 15px;
+    }
+}
+/* PRACTICE AREAS SECTION */
+.practice-areas {
+    background-color: #f5f5f5; /* light gray background for section */
+    padding: 60px 20px;
+}
+
+.practice-areas .section-title {
+    text-align: center;
+    font-size: 2rem;
+    color: #1a1a1a;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+/* GRID LAYOUT FOR CARDS */
+.practice-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* INDIVIDUAL CARDS */
+.practice-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    padding-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.practice-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* CARD IMAGE */
+.practice-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-bottom: 3px solid #ff9800; /* subtle accent underline */
+}
+
+/* CARD HEADINGS */
+.practice-card h3 {
+    font-size: 1.3rem;
+    color: #1a1a1a;
+    margin: 15px 0 10px 0;
+}
+
+/* CARD TEXT */
+.practice-card p {
+    font-size: 0.95rem;
+    color: #333333;
+    padding: 0 15px;
+    line-height: 1.5;
+}
+
+/* CONTACT LINK IN CARD */
+.practice-card .contact-link {
+    color: #ff9800; /* accent color */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.practice-card .contact-link:hover {
+    text-decoration: underline;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .practice-areas {
+        padding: 40px 15px;
+    }
+
+    .practice-card img {
+        height: 160px;
+    }
+}
+/* CONTACT LINKS IN DARK SECTIONS */
+.testimonials a,
+.contact-link {
+    color: #ff9800;  /* bright accent color */
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.testimonials a:hover,
+.contact-link:hover {
+    color: #ffffff;  /* change to white on hover for better visibility */
+    text-decoration: underline;
+}
+
+/* Optional: if you have other dark backgrounds */
+.dark-bg a {
+    color: #ff9800;
+}
+
+.dark-bg a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+ SITE-WIDE GRAY THEME */
+body, html {
+    background-color: #e2e2e2; /* main page background */
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1a1a1a;
+    margin: 0;
+    padding: 0;
+}
+
+/* CONTAINERS AND SECTIONS */
+#contents, .container, section, .about-section, .practice-areas, .achievements-section, .tiff, .testimonials {
+    background-color: #d9d9d9; /* soft gray for all sections */
+    max-width: 1200px;
+    margin: 0 auto 50px auto;
+    padding: 40px 20px;
+    border-radius: 10px;
+}
+
+/* HEADINGS */
+h1, h2, h3, h4 {
+    color: #1a1a1a;
+    margin-bottom: 15px;
+}
+
+/* PARAGRAPHS */
+p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #1a1a1a;
+}
+
+/* LINKS */
+a {
+    color: #ff9800;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #000000;
+    text-decoration: underline;
+}
+
+/* CARDS AND LAWYER / PRACTICE SECTIONS */
+.lawyer-card, .practice-card, .achievements-list li {
+    background-color: #cfcfcf; /* gray cards instead of white */
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin-bottom: 30px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.lawyer-card:hover, .practice-card:hover, .achievements-list li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* DARKER SECTIONS FOR EMPHASIS */
+.dark-bg, .highlight, .tiff.testimonials {
+    background-color: #b3afaf; /* dark gray */
+    color: #f5f5f5;
+}
+
+/* IMAGE STYLING */
+img {
+    max-width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+    border: 2px solid #b0b0b0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+    .about-container, .practice-grid {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .lawyer-card, .practice-card, .achievements-list li {
+        margin-bottom: 20px;
+    }
+}
+.about-section, .tiff, .achievements-section, .testimonials {
+    background-color: #d9d9d9; /* soft gray for readability */
+    color: #1a1a1a; /* dark text */
+    padding: 40px 20px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+/* HEADINGS */
+.about-text h2, .tiff h2, .achievements-section h2, .testimonials h2 {
+    color: #1a1a1a;
+    margin-bottom: 15px;
+}
+
+.about-text h3, .about-text h4 {
+    color: #333333;
+    margin-bottom: 10px;
+}
+
+/* PARAGRAPHS */
+.about-text p, .tiff p, .achievements-section p, .testimonials p {
+    color: #1a1a1a;
+    line-height: 1.6;
+}
+
+/* TESTIMONIALS */
+.testimonials {
+    background-color: #cfcfcf; /* slightly darker gray for testimonial section */
+}
+
+.testimonials h4 {
+    color: #1a1a1a;
+    margin-top: 20px;
+}
+
+.testimonials p {
+    font-style: italic;
+}
+
+/* LINKS */
+.testimonials a, .tiff a {
+    color: #ff9800;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.testimonials a:hover, .tiff a:hover {
+    text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+.news-section {
+    background-color: #d9d9d9; /* soft gray for professional look */
+    color: #1a1a1a; /* dark text for readability */
+    padding: 50px 20px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Section title */
+.news-section .section-title {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Intro paragraph */
+.news-section .news-intro {
+    font-size: 1.1rem;
+    color: #333333;
+    text-align: center;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+/* Grid for articles */
+.news-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+/* Individual news card */
+.news-card {
+    background-color: #f5f5f5; /* slightly lighter for card contrast */
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 300px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Hover effect for cards */
+.news-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Card image */
+.news-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Card content */
+.news-card .news-content {
+    padding: 20px;
+    flex: 1;
+}
+
+/* Article heading */
+.news-card .news-content h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #1a1a1a;
+}
+
+/* Article paragraph */
+.news-card .news-content p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #333333;
+    margin-bottom: 15px;
+}
+
+/* Read more link */
+.news-card .news-content .read-more {
+    color: #ff9800; /* accent color */
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.news-card .news-content .read-more:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .news-grid {
+        justify-content: space-around;
+    }
+}
+
+@media (max-width: 768px) {
+    .news-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .news-card {
+        width: 90%;
+    }
+}
+.news-single-section {
+    background-color: #d9d9d9; /* soft gray background for consistency */
+    color: #1a1a1a; /* dark text for readability */
+    padding: 50px 20px;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Breadcrumb navigation */
 .breadcrumb {
     font-size: 0.9rem;
-    margin-bottom: 30px;
-    color: #555;
+    margin-bottom: 20px;
+    color: #555555;
 }
 
 .breadcrumb a {
-    color: #2c2c2c;
+    color: #ff9800; /* accent color for links */
     text-decoration: none;
-    font-weight: 600;
+    font-weight: bold;
 }
 
 .breadcrumb a:hover {
     text-decoration: underline;
 }
 
+/* Article card */
 .news-single-card {
-    background: #ffffff;
-    padding: 50px 40px;
+    background-color: #f5f5f5; /* slightly lighter gray for content card */
     border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
     max-width: 900px;
     margin: 0 auto;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
 }
 
+/* Article title */
 .news-single-card h1 {
-    font-size: 2.2rem;
+    font-size: 2rem;
     margin-bottom: 15px;
-    color: #2c2c2c;
+    color: #1a1a1a;
 }
 
-.news-meta {
+/* Meta info */
+.news-single-card .news-meta {
     font-size: 0.9rem;
-    color: #777;
+    color: #666666;
     margin-bottom: 25px;
 }
 
-.news-image img {
+/* Article image */
+.news-single-card .news-image img {
     width: 100%;
-    height: 400px;
+    max-height: 450px;
     object-fit: cover;
-    border-radius: 8px;
-    margin-bottom: 30px;
+    border-radius: 10px;
+    margin-bottom: 25px;
 }
 
-.news-full-content {
-    font-size: 1.05rem;
-    line-height: 1.8;
-    color: #444;
-    margin-bottom: 40px;
-}
-
-.news-full-content p {
+/* Article content */
+.news-single-card .news-full-content p {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #1a1a1a;
     margin-bottom: 20px;
 }
 
-.back-to-news {
+/* Back to News link */
+.news-single-card .back-to-news {
     display: inline-block;
-    font-size: 0.95rem;
+    margin-top: 30px;
     padding: 10px 20px;
-    background-color: #2c2c2c;
-    color: #fff;
+    background-color: #1a1a1a;
+    color: #ffffff;
     text-decoration: none;
-    border-radius: 4px;
-    transition: 0.3s ease;
+    border-radius: 5px;
+    transition: background-color 0.3s;
 }
 
-.back-to-news:hover {
-    background-color: #000;
+.news-single-card .back-to-news:hover {
+    background-color: #333333;
 }
 
-/* ===== RESPONSIVE ===== */
-@media (max-width: 992px) {
-    .news-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 600px) {
-    .news-grid {
-        grid-template-columns: 1fr;
-    }
-
+/* Responsive adjustments */
+@media (max-width: 768px) {
     .news-single-card {
-        padding: 30px 15px;
+        padding: 20px;
     }
 
-    .news-image img {
-        height: auto;
+    .news-single-card h1 {
+        font-size: 1.6rem;
     }
 }
-#footer {
-    background-color: #2c2c2c; /* dark solid background for readability */
-    color: #f1f1f1; /* light text color */
-    padding: 50px 20px;
+.news-section {
+    background-color: #d9d9d9; /* soft gray background for professional look */
+    padding: 60px 20px;
+    font-family: 'Arial', sans-serif;
+    color: #1a1a1a;
 }
 
-#footer .section {
-    background-color: rgba(0, 0, 0, 0.5); /* optional semi-transparent overlay */
-    padding: 20px;
-    border-radius: 8px;
-    margin-bottom: 20px;
+/* Section title */
+.news-section .section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: #1a1a1a;
+    font-weight: bold;
 }
 
-#footer .section h4 {
-    color: #fff;
-    font-size: 1.2rem;
-    margin-bottom: 15px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
+/* Grid layout for news cards */
+.news-section .news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
-#footer .section p {
-    color: #e0e0e0;
-    font-size: 0.95rem;
-    line-height: 1.6;
+/* Individual news cards */
+.news-section .news-card {
+    background-color: #f5f5f5; /* lighter gray for cards */
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
 }
 
-#footer .section a {
-    color: #c5a047; /* golden accent for links */
-    text-decoration: none;
-    font-weight: 600;
+/* Hover effect on cards */
+.news-section .news-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
 }
 
-#footer .section a:hover {
-    text-decoration: underline;
-}
-
-/* Contact info styling */
-#footer .contact span {
-    font-weight: 600;
-    color: #fff;
-}
-
-/* Subscribe button */
-#footer .subscribe {
-    display: inline-block;
-    background-color: #c5a047; /* golden button */
-    color: #2c2c2c;
-    text-decoration: none;
-    padding: 10px 20px;
-    border-radius: 5px;
-    margin-top: 10px;
-    font-weight: 600;
-    transition: 0.3s ease;
-}
-
-#footer .subscribe:hover {
-    background-color: #a6873b; /* darker gold on hover */
-}
-
-/* Footnote styling */
-#footnote {
-    background-color: #1f1f1f; /* darker than main footer */
-    padding: 15px 20px;
-    color: #ccc;
-    border-top: 1px solid #444;
-}
-
-#footnote p {
-    font-size: 0.85rem;
-    margin: 0;
-    text-align: right;
-}
-
-#footnote .connect a {
-    display: inline-block;
-    width: 24px;
-    height: 24px;
-    margin-right: 8px;
-    background-size: cover;
-    filter: brightness(1.5); /* make icons brighter */
-}
-
-#footnote .connect a:hover {
-    filter: brightness(2);
-}
-
-/* Responsive Footer */
-@media (max-width: 768px) {
-    #footer .clearfix {
-        flex-direction: column;
-    }
-
-    #footnote p {
-        text-align: center;
-        margin-top: 10px;
-    }
-}
-#footer {
-    background-color: #f2f2f2; /* light grey background matching your site */
-    color: #333; /* dark grey text for readability */
-    padding: 50px 20px;
-    font-family: Arial, Helvetica, sans-serif;
-}
-
-#footer .section {
-    background-color: rgba(255, 255, 255, 0.6); /* subtle semi-transparent overlay */
-    padding: 20px;
-    border-radius: 6px;
-    margin-bottom: 20px;
-}
-
-#footer .section h4 {
-    color: #2c2c2c; /* slightly darker grey for headings */
-    font-size: 1.2rem;
-    margin-bottom: 12px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-
-#footer .section p {
-    color: #555; /* medium grey for text, soft on eyes */
-    font-size: 0.95rem;
-    line-height: 1.6;
-}
-
-#footer .section a {
-    color: #2c2c2c; /* dark grey links */
-    text-decoration: none;
-    font-weight: 600;
-    transition: 0.3s ease;
-}
-
-#footer .section a:hover {
-    color: #555; /* subtle hover effect */
-    text-decoration: underline;
-}
-
-/* Contact info styling */
-#footer .contact span {
-    font-weight: 600;
-    color: #2c2c2c;
-}
-
-/* Subscribe button */
-#footer .subscribe {
-    display: inline-block;
-    background-color: #d9d9d9; /* soft grey button */
-    color: #333;
-    text-decoration: none;
-    padding: 10px 20px;
-    border-radius: 5px;
-    margin-top: 10px;
-    font-weight: 600;
-    transition: 0.3s ease;
-}
-
-#footer .subscribe:hover {
-    background-color: #cfcfcf; /* subtle hover effect */
-}
-
-/* Footnote styling */
-#footnote {
-    background-color: #e2e2e2; /* lighter grey for footnote */
-    padding: 15px 20px;
-    color: #555;
-    border-top: 1px solid #d0d0d0;
-}
-
-#footnote p {
-    font-size: 0.85rem;
-    margin: 0;
-    text-align: right;
-}
-
-#footnote .connect a {
-    display: inline-block;
-    width: 24px;
-    height: 24px;
-    margin-right: 8px;
-    filter: brightness(1.2); /* slightly brighter icons */
-    transition: 0.3s ease;
-}
-
-#footnote .connect a:hover {
-    filter: brightness(1.5); /* subtle hover effect */
-}
-
-/* Responsive Footer */
-@media (max-width: 768px) {
-    #footer .clearfix {
-        flex-direction: column;
-    }
-
-    #footnote p {
-        text-align: center;
-        margin-top: 10px;
-    }
-}
-
-body {
-    background-color: #e2e2e2; /* Light grey for entire page */
-    color: #333;               /* text color stays readable */
-    font-family: Arial, Helvetica, sans-serif;
-}
-
-/* Make main content containers blend with body */
-#contents, .highlight, .featured, .lawyers-section {
-    background-color: #e2e2e2; /* ensures sections inherit light grey */
-}
-
-/* Optional: cards, boxes, adboxes keep white for contrast */
-.box, .frame1, .lawyer-card, #adbox {
-    background-color: #ffffff;  /* keeps content blocks readable */
-}
-
-/* Ensure text inside sections is readable */
-h1, h2, h3, p, span {
-    color: #2c2c2c; /* professional dark grey */
-}
-
-/* Optional: subtle shadow for cards */
-.box, .frame1, .lawyer-card, #adbox {
-    box-shadow: 0 4px 15px rgba(0,0,0,0.05); /* soft shadow */
-}
-
-#contents {
-    background-color: #111;
-    color: #e6e6e6;
-    padding: 40px 0;
-}
-
-.clearfix {
-    width: 90%;
-    max-width: 1100px;
-    margin: auto;
-    display: flex;
-    gap: 40px;
-}
-
-/* ---------- SIDEBAR ---------- */
-.sidebar {
-    width: 30%;
-    background: #1a1a1a;
-    padding: 25px;
-    border-radius: 6px;
-    border: 1px solid #2c2c2c;
-}
-
-.sidebar h2 {
-    color: #ffffff;
-    margin-bottom: 20px;
-    font-size: 20px;
-}
-
-.contact li {
-    margin-bottom: 18px;
-    list-style: none;
-}
-
-.contact p {
-    color: #cfcfcf;
-    line-height: 1.6;
-    font-size: 14px;
-}
-
-/* ---------- MAIN CONTENT ---------- */
-.main {
-    width: 70%;
-}
-
-.main h1 {
-    color: #ffffff;
-    margin-bottom: 5px;
-}
-
-.main h2 {
-    color: #cfcfcf;
-    font-weight: 400;
-    margin-bottom: 20px;
-}
-
-.main p {
-    color: #bdbdbd;
-    margin-bottom: 20px;
-}
-
-/* ---------- FORM CONTAINER ---------- */
-.message {
-    background: #1a1a1a;
-    padding: 30px;
-    border-radius: 6px;
-    border: 1px solid #2c2c2c;
-}
-
-/* ---------- LABELS ---------- */
-.message label {
-    display: block;
-    margin-top: 16px;
-    font-weight: 600;
-    font-size: 14px;
-    color: #e5e5e5;
-}
-
-/* ---------- INPUTS + TEXTAREA ---------- */
-.message input,
-.message textarea {
+/* News card image */
+.news-section .news-card img {
     width: 100%;
-    padding: 12px;
-    margin-top: 6px;
-    background-color: #ffffff;   /* visible on dark background */
-    color: #111;
-    border: 1px solid #555;
-    border-radius: 4px;
-    font-size: 14px;
-    box-sizing: border-box;
-    transition: all 0.25s ease;
+    height: 180px;
+    object-fit: cover;
 }
 
-/* Bigger message box */
-.message textarea {
-    height: 170px;
-    resize: vertical;
+/* News card content */
+.news-section .news-card h3 {
+    font-size: 1.3rem;
+    margin: 15px 20px 10px 20px;
+    color: #1a1a1a;
 }
 
-/* Focus effect */
-.message input:focus,
-.message textarea:focus {
-    outline: none;
-    border-color: #999;
-    box-shadow: 0 0 6px rgba(255,255,255,0.2);
+.news-section .news-card p {
+    font-size: 0.95rem;
+    margin: 0 20px 15px 20px;
+    line-height: 1.6;
+    color: #333333;
 }
 
-/* ---------- SUBMIT BUTTON ---------- */
-#submit {
-    margin-top: 22px;
-    background-color: #ffffff;
-    color: #000;
-    border: none;
-    padding: 13px 28px;
-    font-size: 15px;
-    font-weight: 600;
-    border-radius: 4px;
-    cursor: pointer;
-    transition: all 0.25s ease;
+/* Read more link */
+.news-section .news-card .read-more {
+    display: inline-block;
+    margin: 0 20px 20px 20px;
+    padding: 8px 15px;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    transition: background-color 0.3s;
 }
 
-/* Hover */
-#submit:hover {
-    background-color: #dcdcdc;
+.news-section .news-card .read-more:hover {
+    background-color: #333333;
 }
 
-/* Click effect */
-#submit:active {
-    transform: scale(0.97);
-}
-
-/* ---------- RESPONSIVE (MOBILE FRIENDLY) ---------- */
-@media (max-width: 900px) {
-    .clearfix {
-        flex-direction: column;
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .news-section .news-grid {
+        gap: 20px;
     }
 
-    .sidebar,
-    .main {
-        width: 100%;
+    .news-section .news-card img {
+        height: 150px;
     }
+}
+.practice-areas .contact-link {
+    color: #000000 !important;
+    text-decoration: underline; /* optional, keeps it looking like a link */
+}
+
+#promise{
+background color:#fff;
+}
+.highlight {
+    background-color: #f2f2f2;   /* light gray background */
+    padding: 60px 40px;
+    width: 100%;
+}
+
+/* Make items sit side by side */
+.highlight .clearfix {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* ===== Testimonial Box ===== */
+.testimonial {
+    background-color: #ffffff;   /* white card */
+    color: #000000;              /* black text */
+    padding: 30px;
+    flex: 1;
+    min-width: 300px;
+    border-left: 6px solid #000; /* law-firm style accent */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.testimonial h2 {
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.testimonial p {
+    font-style: italic;
+    line-height: 1.6;
+}
+
+.testimonial span {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #444;
+}
+
+/* ===== Promise Section ===== */
+#promise {
+    background-color: #000000;   /* black background */
+    color: #ffffff;              /* white text */
+    padding: 30px;
+    flex: 1;
+    min-width: 300px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+#promise h1 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+#promise p {
+    line-height: 1.7;
+    color: #e0e0e0; /* soft white for readability */
 }
